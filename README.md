@@ -1,3 +1,27 @@
+# samp-precise-timers — Rust core (Fase 8)
+
+> The original plugin is **already Rust**; in
+> [samp-server-rust](https://github.com/NathanKanaeru/samp-rust)
+> its 3 natives (`SetPreciseTimer`, `DeletePreciseTimer`,
+> `ResetPreciseTimer`, exact `samp-precise-timers.inc`) are
+> built into the core timer manager
+> (`crates/samp-server-script/src/precise_timers.rs` +
+> `timers.rs`, mirrored in [`rust/`](rust/)), including
+> next-deadline tracking. Old `.pwn` files work unchanged, no
+> plugin needed. Precision bound: timers fire on the server
+> tick (`sleep` in server.cfg, default 5 ms). QA: see
+> [`rust/QA-LEDGER.md`](rust/QA-LEDGER.md).
+>
+> Credits: original samp-precise-timers by **bmisiak**
+> (net4game.com). Licence: see [LICENSE](LICENSE) (unchanged,
+> LGPL-3.0). Fork of
+> [bmisiak/samp-precise-timers](https://github.com/bmisiak/samp-precise-timers);
+> original docs below.
+
+---
+
+---
+
 # samp-precise-timers ⌚
 
 Developed for [net4game.com](https://net4game.com) (RolePlay), this SA-MP plugin provides precise timers for the server. It is written in [Rust](https://rust-lang.org), a memory-safe language.
